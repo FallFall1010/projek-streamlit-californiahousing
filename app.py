@@ -28,35 +28,35 @@ st.set_page_config(
 st.markdown(
     """
     <style>
-    /* Latar belakang utama dengan gradasi hijau gelap halus */
+    /* Latar belakang utama dengan gradasi biru gelap (navy) */
     [data-testid="stAppViewContainer"] {
-        background: linear-gradient(160deg, #091310 0%, #0E1F1A 50%, #122922 100%);
+        background: linear-gradient(160deg, #070D1C 0%, #0D1833 50%, #132347 100%);
     }
 
-    /* Sidebar dengan gradasi dark jade */
+    /* Sidebar dengan gradasi midnight navy */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #0D1B17 0%, #132A23 100%);
-        border-right: 1px solid rgba(0, 168, 107, 0.25);
+        background: linear-gradient(180deg, #091022 0%, #101D3D 100%);
+        border-right: 1px solid rgba(59, 130, 246, 0.28);
     }
 
-    /* Kartu st.metric dengan aksen border & gradasi jade */
+    /* Kartu st.metric dengan border biru navy terang agar panah hijau/merah kontras */
     [data-testid="stMetric"] {
-        background: linear-gradient(135deg, rgba(0, 168, 107, 0.14), rgba(16, 185, 129, 0.05));
-        border: 1px solid rgba(0, 168, 107, 0.35);
+        background: linear-gradient(135deg, rgba(30, 58, 138, 0.35), rgba(15, 23, 42, 0.65));
+        border: 1px solid rgba(96, 165, 250, 0.35);
         border-radius: 12px;
         padding: 14px 16px;
     }
 
-    /* Tombol utama dengan gradasi hijau jade */
+    /* Tombol utama dengan gradasi navy ke royal blue */
     .stButton > button, .stFormSubmitButton > button, .stDownloadButton > button {
-        background: linear-gradient(90deg, #008B5E 0%, #00A86B 50%, #10B981 100%);
+        background: linear-gradient(90deg, #1E3A8A 0%, #2563EB 55%, #3B82F6 100%);
         color: #FFFFFF;
         border: none;
         border-radius: 8px;
         font-weight: 600;
     }
     .stButton > button:hover, .stFormSubmitButton > button:hover, .stDownloadButton > button:hover {
-        background: linear-gradient(90deg, #00A86B 0%, #10B981 100%);
+        background: linear-gradient(90deg, #2563EB 0%, #3B82F6 100%);
         color: #FFFFFF;
     }
     </style>
