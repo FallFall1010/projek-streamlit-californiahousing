@@ -25,7 +25,44 @@ st.set_page_config(
     page_icon="🏠",
     layout="wide",
 )
+st.markdown(
+    """
+    <style>
+    /* Latar belakang utama dengan gradasi hijau gelap halus */
+    [data-testid="stAppViewContainer"] {
+        background: linear-gradient(160deg, #091310 0%, #0E1F1A 50%, #122922 100%);
+    }
 
+    /* Sidebar dengan gradasi dark jade */
+    [data-testid="stSidebar"] {
+        background: linear-gradient(180deg, #0D1B17 0%, #132A23 100%);
+        border-right: 1px solid rgba(0, 168, 107, 0.25);
+    }
+
+    /* Kartu st.metric dengan aksen border & gradasi jade */
+    [data-testid="stMetric"] {
+        background: linear-gradient(135deg, rgba(0, 168, 107, 0.14), rgba(16, 185, 129, 0.05));
+        border: 1px solid rgba(0, 168, 107, 0.35);
+        border-radius: 12px;
+        padding: 14px 16px;
+    }
+
+    /* Tombol utama dengan gradasi hijau jade */
+    .stButton > button, .stFormSubmitButton > button, .stDownloadButton > button {
+        background: linear-gradient(90deg, #008B5E 0%, #00A86B 50%, #10B981 100%);
+        color: #FFFFFF;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+    }
+    .stButton > button:hover, .stFormSubmitButton > button:hover, .stDownloadButton > button:hover {
+        background: linear-gradient(90deg, #00A86B 0%, #10B981 100%);
+        color: #FFFFFF;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
 
 # =============================================================
 # 1. PEMUATAN DATA & PERHITUNGAN EDA 10 MASALAH KRITIS (CACHED)
